@@ -1,0 +1,13 @@
+[
+  { "id": 1, "name": "IPhone 14", "price": 12000, "image": "https://i5.walmartimages.com/seo/Restored-Apple-iPhone-14-Pro-Max-1TB-Deep-Purple-Cricket-Wireless-MQ953LL-A-Refurbished_1385d15c-17b0-4392-8fc1-414cae1a51ed.75f6972b7faabe8490df9e82084adf01.jpeg", "categoryId": 1 },
+  { "id": 2, "name": "MacBook Pro", "price": 25000, "image": "https://www.myordi.ma/media/2024/01/Apple-MacBook-Pro-14-Pouces-2023-M2-Pro-Gris-sideral-MPHE3LL-A-myordi.ma_.jpg", "categoryId": 2 },
+  { "id": 3, "name": "Écouteurs", "price": 500, "image": "https://m.media-amazon.com/images/I/61xq4xSLUGL.jpg", "categoryId": 3 },
+  
+  { "id": 4, "name": "Samsung S22", "price": 9500, "image": "https://images.samsung.com/africa_fr/smartphones/galaxy-s22-ultra/models/images/galaxy-s22_models_colors_pink-gold.jpg", "categoryId": 1 },
+
+  { "id": 5, "name": "HP Pavilion 15", "price": 8700, "image": "https://m.media-amazon.com/images/I/71QfKo6n2mL._AC_SL1500_.jpg", "categoryId": 2 },
+
+  { "id": 6, "name": "Clavier mécanique RGB", "price": 350, "image": "https://m.media-amazon.com/images/I/61Ck77L8mWL._AC_SL1500_.jpg", "categoryId": 3 }
+
+
+]
